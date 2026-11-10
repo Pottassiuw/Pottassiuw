@@ -14,7 +14,7 @@
 
 ## 👤 Sobre
 
-Estudo ADS na FATEC (2° semestre) e estagio na **EDP** como analista no planejamento de manutenção de redes — trabalho com Python, BI, Excel e ferramentas internas que desenvolvo. Tenho base em fullstack (Java/Spring, Node.js, React/Next.js) e estou com LLMs no radar.
+Estudo DSM na FATEC (2° semestre) e estagio na **EDP** como analista no planejamento de manutenção de redes — trabalho com Python, BI, Excel, Databricks e ferramentas internas que desenvolvo. Tenho base em fullstack (Java/Spring, Node.js, React/Next.js) e estou com LLMs no radar.
 
 ---
 
@@ -31,7 +31,7 @@ Estudo ADS na FATEC (2° semestre) e estagio na **EDP** como analista no planeja
 ## 💼 Experiência
 
 🏢 **EDP** · Estagiário — Planejamento de Manutenção *(presente)*
-> Atuo como analista com Python, Power BI, Excel e ferramentas internas construídas por mim.
+> Atuo como analista com Python, Power BI, Excel, Databricks e ferramentas internas construídas por mim.
 
 ---
 
