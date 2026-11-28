@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" role="img" aria-label="K · Pottassiuw — Thiago Nascimento">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#16282d" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="840" height="180" fill="#101c20" />
+  <rect width="840" height="180" fill="url(#grid)" opacity="0.65" />
+  <rect x="0.5" y="0.5" width="839" height="179" fill="none" stroke="#254045" />
+
+  <!-- Top editorial rule -->
+  <rect x="0" y="0" width="840" height="3" fill="#73c9c5" />
+  <rect x="0" y="0" width="160" height="3" fill="#ff3461" />
+
+  <!-- Periodic Table Element Tile (K · 19) -->
+  <rect x="24" y="22" width="136" height="136" fill="#0b1417" stroke="#73c9c5" stroke-width="1.2" />
+  <rect x="24" y="155" width="136" height="3" fill="#ff3461" />
+
+  <text x="35" y="42" fill="#73c9c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">19</text>
+  <text x="149" y="42" text-anchor="end" fill="#6d918e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">39.098</text>
+  <text x="92" y="106" text-anchor="middle" fill="#f4f3e9" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700">K</text>
+  <text x="92" y="136" text-anchor="middle" fill="#73c9c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="2.4">POTASSIUW</text>
+
+  <!-- Right Identity Block -->
+  <text x="186" y="46" fill="#73c9c5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">THIAGO NASCIMENTO · SÃO JOSÉ DOS CAMPOS, SP</text>
+  <text x="186" y="82" fill="#f4f3e9" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-0.5">K · Pottassiuw</text>
+  <text x="186" y="109" fill="#bcd8d5" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">elemento 19. reativo. essencial. raramente visto em estado puro.</text>
+
+  <line x1="186" y1="123" x2="816" y2="123" stroke="#223a3e" stroke-width="1" />
+
+  <!-- Tags (sharp 0px geometry) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">
+    <rect x="186" y="134" width="144" height="24" fill="#15262b" stroke="#2a474c" />
+    <rect x="195" y="143" width="6" height="6" fill="#ff3461" />
+    <text x="208" y="150" fill="#f4f3e9">BACKEND &amp; DADOS</text>
+
+    <rect x="338" y="134" width="154" height="24" fill="#15262b" stroke="#2a474c" />
+    <text x="415" y="150" text-anchor="middle" fill="#bcd8d5">EDP · PLANEJAMENTO</text>
+
+    <rect x="500" y="134" width="106" height="24" fill="#15262b" stroke="#2a474c" />
+    <text x="553" y="150" text-anchor="middle" fill="#bcd8d5">FATEC · DSM</text>
+
+    <rect x="614" y="134" width="118" height="24" fill="#15262b" stroke="#2a474c" />
+    <text x="673" y="150" text-anchor="middle" fill="#bcd8d5">ARCH · NEOVIM</text>
+  </g>
+</svg>

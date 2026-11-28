@@ -1,101 +1,78 @@
 <div align="center">
-
-# K · Pottassiuw
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Full+Stack+Dev+%F0%9F%87%A7%F0%9F%87%B7;Java+%7C+TypeScript+%7C+Python;Backend+first%2C+but+not+only)](https://git.io/typing-svg)
-
-![](https://img.shields.io/badge/São_Paulo-SP-7AA2F7?style=for-the-badge&logo=googlemaps&logoColor=white)
-![](https://img.shields.io/badge/ADS-2°_semestre-7AA2F7?style=for-the-badge)
-![](https://img.shields.io/badge/EDP-Estagiário-00A651?style=for-the-badge)
-
+  <img src="./assets/k-header.svg" alt="K · Pottassiuw — Thiago Nascimento" width="100%" />
+  <br /><br />
+  <a href="https://pottassiuw.github.io/Metapholio/">Portfólio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/thiago-nascimento-729077292">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:pottassiuw@proton.me">pottassiuw@proton.me</a> &nbsp;·&nbsp;
+  <a href="https://github.com/FawkesCode">FawkesCode</a>
 </div>
 
 ---
 
-## 👤 Sobre
+### Sobre
 
-Estudo DSM (Desenvolvimento de Software Multiplataforma) na FATEC e estagio na **EDP** como analista no planejamento de manutenção de redes — trabalho com Python, BI, Excel, Databricks e ferramentas internas que desenvolvo. Tenho base em fullstack (Java/Spring, Node.js, React/Next.js) e estou com LLMs no radar.
+Sou **Thiago Nascimento**, desenvolvedor de São José dos Campos (SP). Estudo **DSM** na **FATEC** (depois de cursar ADS e me formar técnico em Desenvolvimento de Sistemas pela **ETEC**) e estagio na **EDP** no planejamento de manutenção de redes.
 
----
+No dia a dia transito entre **backend**, **dados** e **automação** — do código de APIs em TypeScript e Java até pipelines em Python, SQL e ferramentas internas construídas para tirar processos críticos de planilhas.
 
-## 🛠️ Stack
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=java,spring,ts,nodejs,react,nextjs,python,postgres,supabase,docker,linux,git&perline=6)](https://skillicons.dev)
-
-</div>
+> *Penso em produto antes de pensar em tecnologia. Backend é a parte que ninguém vê — então faço com cuidado.*
 
 ---
 
-## 💼 Experiência
+### Organizações & APIs FATEC
 
-🏢 **EDP** · Estagiário — Planejamento de Manutenção *(presente)*
-> Atuo como analista com Python, Power BI, Excel, Databricks e ferramentas internas construídas por mim.
+Projetos em equipe onde atuei com maior volume de código, modelagem ou liderança de produto:
 
----
-
-## 🚀 Projetos
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pottassiuw/ReObserve">🏢 ReObserve</a></h3>
-      <p>Sistema de gestão empresarial — lançamentos contábeis, notas fiscais e períodos fiscais.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/github/last-commit/Pottassiuw/ReObserve?style=flat-square&color=7AA2F7"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pottassiuw/Weeat">🍽️ Weeat</a></h3>
-      <p>Plataforma de descoberta de restaurantes — visibilidade para pequenos negócios.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/github/last-commit/Pottassiuw/Weeat?style=flat-square&color=7AA2F7"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pottassiuw/Boys-chat">💬 Boys-chat</a></h3>
-      <p>Aplicação de chat em tempo real.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/github/last-commit/Pottassiuw/Boys-chat?style=flat-square&color=7AA2F7"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Pottassiuw/Portifas">🗂️ Portifas</a></h3>
-      <p>Portfólio acadêmico completo em Next.js + TypeScript.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-      <img src="https://img.shields.io/github/last-commit/Pottassiuw/Portifas?style=flat-square&color=7AA2F7"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/FawkesCode/API-2026.01">☕ API FATEC 2026.1</a></h3>
-      <p>Projeto integrador semestral — API em Java desenvolvida na FATEC ADS.</p>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/github/last-commit/FawkesCode/API-2026.01?style=flat-square&color=7AA2F7"/>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
-</table>
+| Projeto | Organização / Contexto | Papel & Contribuição | Stack |
+|---|---|---|---|
+| **[Ordens de Serviço · Altave](https://github.com/FawkesCode/API-2026.02)** | [`FawkesCode`](https://github.com/FawkesCode) · 2º sem. DSM (2026-2) | Maior contribuidor (`99 commits` / `99 PRs`). Histórico de tickets, troca de prioridade, alertas de SLA, validação de sessão e controle de concorrência. | `Next.js 16` · `React 19` · `TypeScript` · `Prisma` · `MariaDB` |
+| **[We Logic · Newe Log](https://github.com/FawkesCode/API-2026.01)** | [`FawkesCode`](https://github.com/FawkesCode) · 2º sem. ADS (2026-1) | **Product Owner** e principal contribuidor (`11 commits` / `6 PRs`). Backlog, DoR/DoD, gestão de compras, cotações e estoque. | `Java 21` · `Spring Boot` · `JavaFX` · `MySQL 8` |
+| **[TSCrum · Fatecos](https://github.com/LucaSuzuki/FATEC-API-2025)** | Colaboração · 1º sem. ADS (2025-2) | **Product Owner** (`34 commits` / `3 PRs`). Backlog ágil, documentação e modularização de rotas dinâmicas em Flask. | `Python` · `Flask` · `JavaScript` · `Bootstrap` |
+| **[BDR-2026.02](https://github.com/Pottassiuw/BDR-2026.02)** | FATEC SJC · Banco do Projeto API | Modelagem conceitual/lógica, DDL/DML, 6 procedures, 6 functions, 6 triggers, dicionário de dados e automação em Python. | `MySQL 8` · `Python` |
 
 ---
 
-## 📊 GitHub Stats
+### Experiência & Engenharia
 
-<div align="center">
+- **EDP · Estagiário em Planejamento de Manutenção** *(atual)*
+  - **Helios** *(sistema interno)* — Tirei a carteira de manutenção (+16 mil linhas) das planilhas para PostgreSQL com API em FastAPI e interface em React + TanStack Query, integrando plano de execução, metas e abertura de notas no SAP Fiori.
+  - **[`EDP---SuperAnalyst`](https://github.com/Pottassiuw/EDP---SuperAnalyst)** — Unificação das regras de negócio para geração de pacotes de manutenção e poda (ES e SP) em Python, notebooks analíticos e estudos de integração com LLMs.
+  - Atuação também em repositórios privados da organização [`ddpm-dev`](https://github.com/ddpm-dev) e automações com Python, Databricks, Power BI e Excel.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Pottassiuw&theme=tokyonight&border_radius=10)](https://git.io/streak-stats)
-
-</div>
+- **PIT (Parque de Inovação Tecnológica) · Estágio anterior**
+  - **[`ReObserve`](https://github.com/Pottassiuw/ReObserve)** & **[`ReObserve-Server`](https://github.com/Pottassiuw/ReObserve-Server)** — Gestão contábil multiempresa, leitura automática de XML de NF-e, períodos fiscais e controle de permissões (`React 19`, `TypeScript`, `Express 5`, `Prisma`, `PostgreSQL`, `Docker`).
+  - **ConexZap** *(interno)* — Roteador multi-tenant de mensagens do WhatsApp usando `Baileys` + `LLM` para triagem automática entre atendimento, projetos e software.
 
 ---
 
-## 🎓 Formação
+### Outros Projetos & Laboratório
 
-- 🎓 Análise e Desenvolvimento de Sistemas · **FATEC** *(em curso)*
-- 📜 Técnico em Desenvolvimento de Sistemas · **ETEC**
+- **[`AV3-i-hate-you`](https://github.com/Pottassiuw/AV3-i-hate-you)** *(Greencode)* — Backend de logística reversa com camada analítica, API de parceiros (`Swagger/OpenAPI`) e worker assíncrono de relatórios (`Node.js 22`, `Fastify`, `TypeScript`, `Prisma`, `PostgreSQL`).
+- **[`Weeat`](https://github.com/Pottassiuw/Weeat)** *(`151 commits` · TCC ETEC)* — Plataforma de descoberta e cardápios para dar visibilidade a pequenos restaurantes (`React`, `TypeScript`, `Node.js`, `Express`, `Prisma`, `MySQL`).
+- **[`Boys-chat`](https://github.com/Pottassiuw/Boys-chat)** — Chat em tempo real com login Google (`Next.js`, `NextAuth`, `Pusher`, `Upstash Redis`).
+- **[`Metapholio`](https://github.com/Pottassiuw/Metapholio)** — Portfólio editorial em `Astro` + `Bun` inspirado em *Metaphor: ReFantazio*, publicado no [GitHub Pages](https://pottassiuw.github.io/Metapholio/).
+- **[`Ricing-dotfiles`](https://github.com/Pottassiuw/Ricing-dotfiles)** & **[`Nvim-Dotfiles`](https://github.com/Pottassiuw/Nvim-Dotfiles)** — Ambiente reproduzível em Arch Linux com compositor Wayland `Niri`, `Waybar`, `Zsh`, `Pywal` e `Neovim` em `Lua`.
+
+---
+
+### Stack
+
+| Área | Ferramentas |
+|---|---|
+| **Backend & APIs** | `TypeScript` · `Node.js` (`Express`, `Fastify`) · `Java` (`Spring Boot`, `JavaFX`) · `Python` (`FastAPI`, `Flask`) · `Prisma` |
+| **Dados & Infra** | `PostgreSQL` · `MySQL / MariaDB` · `pandas` · `Databricks` · `Power BI` · `Redis` · `Docker` |
+| **Web & Interfaces** | `React` · `Next.js` · `Astro` · `Tailwind CSS` · `Vite` · `Bun` |
+| **Ambiente & Lab** | `Arch Linux` · `Niri` · `Neovim (Lua)` · `Git / GitHub Actions` · `Raspberry Pi` · `LLMs / Hermes Agent` |
+
+---
+
+### Formação
+
+- **FATEC São José dos Campos** — Desenvolvimento de Software Multiplataforma *(em curso)* · cursou 1º–2º sem. de ADS *(2025–2026)*
+- **ETEC** — Técnico em Desenvolvimento de Sistemas *(concluído)*
 
 ---
 
 <div align="center">
-<sub>em construção · como sempre</sub>
+  <sub>em construção · como sempre</sub>
 </div>
